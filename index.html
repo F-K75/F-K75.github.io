@@ -1,88 +1,138 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keshav Frendia — AI Engineer</title>
-<meta name="description" content="AI Engineer building multi-agent products, backed by 4 years of production Azure data engineering. Creator of Forge and IncogniTube.">
-<meta property="og:title" content="Keshav Frendia — AI Engineer"><meta property="og:type" content="website"><meta property="og:url" content="https://f-k75.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<title>Keshav Frendia — Portfolio 2026</title>
+<meta name="description" content="AI Engineer building multi-agent products, backed by 4 years of production Azure data engineering.">
+<meta property="og:title" content="Keshav Frendia — Portfolio"><meta property="og:type" content="website"><meta property="og:url" content="https://f-k75.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23e83a1c'/%3E%3Ctext x='50' y='68' font-size='52' font-family='Arial' font-weight='bold' fill='%23f3ecdc' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;500;700;800;900&family=Space+Mono:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f1f1ef;--ink:#0a0a0a;--muted:#55554f;--line:#dcdcd6}
+:root{--char:#161616;--cream:#f3ecdc;--red:#e83a1c;--green:#173f35;--navy:#1c2a5e;--amber:#e8912d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
-a{color:var(--ink);font-weight:600}
-.wrap{max-width:1440px;margin:0 auto;padding:0 6vw}
-.top{display:flex;justify-content:space-between;padding:28px 0;font-weight:600}
-.top nav{display:flex;gap:28px}.top nav a{text-decoration:none;font-weight:500}
-.hero{display:grid;grid-template-columns:1.02fr .98fr;gap:6vw;padding:70px 0 40px;align-items:start}
-.name{font-family:"Inter Tight";font-size:clamp(84px,13vw,250px);line-height:.9;letter-spacing:-.04em;font-weight:800;margin:0}
-.statement{font-family:"Inter Tight";font-size:clamp(28px,3.2vw,46px);line-height:1.15;font-weight:650;letter-spacing:-.02em;margin:56px 0 0;max-width:14ch}
-.intro{font-size:20px;font-weight:500;line-height:1.45;margin:40px 0 0;max-width:34rem}
-.links{margin-top:36px;display:flex;gap:26px;flex-wrap:wrap}
-.portrait{position:relative;background:#f8f8f8;aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.portrait .ghost{position:absolute;font-family:"Inter Tight";font-weight:800;font-size:clamp(120px,16vw,280px);letter-spacing:-.05em;color:#e3e3de;transform:translate(-28px,-18px)}
-.portrait .mono{position:relative;font-family:"Inter Tight";font-weight:800;font-size:clamp(120px,16vw,280px);letter-spacing:-.05em}
-.label{position:absolute;font-family:"Inter Tight";font-size:clamp(24px,2.8vw,42px);font-weight:650;line-height:1.15;z-index:2}
-.label.tr{top:-8px;right:0;text-align:left;transform:translateY(-55%)}
-.label.bl{bottom:0;left:0;transform:translate(-12%,45%)}
-.descriptors{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;padding:170px 0 30px;font-size:22px;font-weight:500;line-height:1.35}
-.marquee{overflow:hidden;white-space:nowrap;padding:54px 0 90px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.marquee-track{display:inline-block;animation:scroll 30s linear infinite;font-family:"Inter Tight";font-weight:700;font-size:28px}
-.marquee span{margin:0 56px}
+body{margin:0;font-family:Archivo,system-ui,sans-serif;background:var(--char);color:var(--cream)}
+a{color:inherit;font-weight:700}
+.spread{position:relative;padding:64px 6vw;overflow:hidden}
+.grid-dark{background-image:linear-gradient(rgba(243,236,220,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(243,236,220,.07) 1px,transparent 1px);background-size:34px 34px}
+.grid-light{background-image:linear-gradient(rgba(20,20,20,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(20,20,20,.08) 1px,transparent 1px);background-size:34px 34px}
+.corner{display:flex;justify-content:space-between;font-family:"Space Mono";font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.hero{min-height:92vh;display:flex;flex-direction:column}
+.hero-center{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;z-index:2}
+.pixel{font-family:"Space Mono";letter-spacing:.18em;text-transform:uppercase;font-size:14px}
+.hero h1{color:var(--red);font-size:clamp(64px,13vw,210px);line-height:.88;letter-spacing:-.035em;font-weight:900;margin:22px 0 0;text-transform:uppercase}
+.hero .year{align-self:flex-end;font-family:"Space Mono";font-size:22px;margin-right:8vw}
+.hero-links{display:flex;gap:28px;justify-content:center;margin-top:44px;flex-wrap:wrap}
+.hero-links a{text-decoration:none;border:1.5px solid var(--cream);border-radius:999px;padding:10px 22px}
+.sticker{position:absolute;font-family:"Space Mono";font-size:13px;background:var(--cream);color:var(--char);padding:8px 14px;transform:rotate(-5deg);font-weight:700;z-index:3}
+.s1{top:18%;left:4%}.s2{top:24%;right:4%;transform:rotate(4deg);background:var(--red);color:var(--cream)}
+.s3{bottom:16%;left:6%;transform:rotate(3deg)}.s4{bottom:20%;right:6%;transform:rotate(-4deg)}
+.about{background:var(--cream);color:#141414}
+.about-grid{display:grid;grid-template-columns:.9fr 1.4fr;gap:6vw;align-items:start;margin-top:40px}
+.photo-wrap{position:relative;transform:rotate(-2deg)}
+.photo-wrap:before{content:"";position:absolute;inset:0;background:var(--red);transform:translate(16px,16px)}
+.photo-wrap img{position:relative;width:100%;display:block;filter:grayscale(.2) contrast(1.05)}
+.caption{font-family:Caveat,cursive;font-size:28px;transform:rotate(-2deg);margin-top:26px}
+.thin{font-weight:300}.heavy{font-weight:900}
+h2{font-size:clamp(48px,7.5vw,110px);line-height:.92;letter-spacing:-.03em;margin:0;text-transform:uppercase}
+.select-box{border:2px solid var(--red);padding:22px;position:relative}
+.select-box:before,.select-box:after{content:"";position:absolute;width:12px;height:12px;background:var(--cream);border:2px solid var(--red)}
+.select-box:before{top:-8px;left:-8px}.select-box:after{bottom:-8px;right:-8px}
+.about p{font-size:18px;line-height:1.55;max-width:42rem}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:44px}
+.cols h3{font-family:"Space Mono";font-size:14px;letter-spacing:.12em;text-transform:uppercase}
+.cols p,.cols li{font-size:16px;line-height:1.55}.cols ul{padding-left:18px}
+.divider{background:var(--char)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:60px}
+.tab{background:var(--cream);color:#141414;font-weight:700;padding:12px 20px;border-radius:12px 12px 0 0;transform:rotate(-1deg)}
+.tab:nth-child(even){transform:rotate(1.5deg);background:var(--red);color:var(--cream)}
+.case{display:grid;grid-template-columns:35% 65%;gap:5vw;align-items:center}
+.case.alt{grid-template-columns:65% 35%}
+.pill{display:inline-block;border:1.5px solid currentColor;border-radius:999px;padding:5px 14px;font-family:"Space Mono";font-size:13px}
+.case h3{font-size:clamp(36px,4.5vw,64px);line-height:.95;letter-spacing:-.025em;margin:20px 0;text-transform:uppercase}
+.case p{font-size:17px;line-height:1.55;max-width:34rem}
+.swatches{display:flex;gap:8px;margin-top:24px}.sw{width:34px;height:34px;border-radius:8px;border:1px solid rgba(0,0,0,.15)}
+.collage{position:relative;min-height:420px}
+.card{position:absolute;background:var(--cream);color:#141414;padding:28px;width:62%;box-shadow:0 24px 50px rgba(0,0,0,.28)}
+.card b{font-family:"Space Mono";font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.card .big{font-size:clamp(30px,3.6vw,52px);font-weight:900;line-height:.95;letter-spacing:-.02em;margin:12px 0}
+.card.c1{top:0;left:0;transform:rotate(-3deg)}
+.card.c2{bottom:0;right:0;transform:rotate(2.5deg);background:var(--char);color:var(--cream)}
+.hand{font-family:Caveat,cursive;font-size:30px;color:var(--red)}
+.green{background:var(--green)}.navy{background:var(--navy)}.amber{background:var(--amber);color:#1c1305}.cream-s{background:var(--cream);color:#141414}
+.marquee{overflow:hidden;white-space:nowrap;padding:20px 0;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+.marquee-track{display:inline-block;animation:scroll 26s linear infinite;font-weight:900;font-size:34px;text-transform:uppercase;letter-spacing:-.01em}
+.marquee span{margin:0 34px}
 @keyframes scroll{to{transform:translateX(-50%)}}
-section{padding:80px 0;border-top:1px solid var(--line)}
-h2{font-family:"Inter Tight";font-size:clamp(36px,4.5vw,64px);letter-spacing:-.03em;margin:0 0 44px;font-weight:700}
-.project{display:grid;grid-template-columns:1fr 1.4fr;gap:6vw;padding:36px 0;border-top:1px solid var(--line)}
-.project:first-of-type{border-top:0;padding-top:0}
-.kicker{font-weight:600;color:var(--muted);margin:0 0 6px}
-.project h3{font-family:"Inter Tight";font-size:34px;margin:0;letter-spacing:-.02em}
-.project p{font-size:18px;margin:0 0 14px;max-width:42rem}
-.tags{color:var(--muted);font-weight:500}
-.job{display:grid;grid-template-columns:220px 1fr;gap:40px;padding:30px 0;border-top:1px solid var(--line)}
-.job:first-of-type{border-top:0;padding-top:0}
-.when{font-weight:600}.job h3{font-family:"Inter Tight";font-size:26px;margin:0 0 4px}
-.where{color:var(--muted);font-weight:550;margin:0 0 10px}.job p:last-child{font-size:17px;max-width:44rem;margin:0}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.skill h3{font-family:"Inter Tight";font-size:24px;margin:0 0 14px}
-.skill ul{list-style:none;padding:0;margin:0;font-size:18px;font-weight:500}.skill li{padding:4px 0}
-.contact h2{max-width:12ch}.contact p{font-size:20px;max-width:36rem}
-footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding:34px 0 52px;border-top:1px solid var(--line);font-weight:500}
-@media(max-width:900px){.hero{grid-template-columns:1fr}.portrait{margin-top:30px}.descriptors{grid-template-columns:1fr 1fr}.project,.job,.skills{grid-template-columns:1fr}.top nav{display:none}.label.bl{transform:translate(0,45%)}}
+.closing{background:var(--red);color:var(--cream)}
+.closing h2{font-size:clamp(56px,9vw,140px)}
+.contact-btn{display:inline-block;background:var(--char);color:var(--cream);text-decoration:none;padding:16px 34px;border-radius:999px;font-size:19px;margin-top:36px}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:70px;font-family:"Space Mono";font-size:14px}
+@media(max-width:900px){.about-grid,.case,.case.alt,.cols{grid-template-columns:1fr}.collage{min-height:520px}.sticker{display:none}}
 </style></head>
 <body>
-<div class="wrap">
 
-<div class="hero">
-  <div>
-    <h1 class="name">Keshav<br>Frendia</h1>
-    <p class="statement">AI products,<br>built to ship.</p>
-    <p class="intro">AI Engineer building multi-agent systems and LLM products like Forge, backed by 4 years of production Azure data engineering at Mu Sigma. Bengaluru-based, open to relocating.</p>
-    <div class="links"><a href="resume.pdf">Résumé ↗</a><a href="https://www.linkedin.com/in/frendiakeshav">LinkedIn ↗</a><a href="https://github.com/F-K75">GitHub ↗</a></div>
+<header class="spread hero grid-dark">
+  <div class="corner"><span>Keshav Frendia</span><span>KF®</span></div>
+  <span class="sticker s1">AI Engineer</span><span class="sticker s2">Forge creator</span>
+  <span class="sticker s3">Bengaluru, IN</span><span class="sticker s4">Open to work</span>
+  <div class="hero-center">
+    <div class="pixel">Portfolio of Keshav Frendia</div>
+    <h1>AI<br>Engineer</h1>
+    <div class="year">2026</div>
+    <div class="hero-links"><a href="resume.pdf">Résumé</a><a href="https://www.linkedin.com/in/frendiakeshav">LinkedIn</a><a href="https://github.com/F-K75">GitHub</a></div>
   </div>
-  <div class="portrait"><span class="label tr">AI<br>Engineer</span><img src="profile.jpg" alt="Keshav Frendia" style="width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)"><span class="label bl">Data<br>Engineering</span></div>
-</div>
-<div class="descriptors"><div>Multi-agent<br>systems</div><div>RAG &amp; LLM<br>products</div><div>Production data<br>platforms</div><div>IncogniTube<br>creator</div></div>
-<div class="marquee"><div class="marquee-track"><span>Python</span><span>FastAPI</span><span>React</span><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>LangChain</span><span>Docker</span><span>Python</span><span>FastAPI</span><span>React</span><span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>LangChain</span><span>Docker</span></div></div>
+  <div class="corner"><span>Multi-agent systems</span><span>Scroll ↓</span></div>
+</header>
 
-<section id="work"><h2>Selected work</h2>
-<article class="project"><div><p class="kicker">AI Product</p><h3>Forge</h3></div><div><p>An AI-powered full-stack app builder. Describe an app in natural language and a coordinated team of agents — Architect, Designer, Developer, Integration, QA — builds the frontend, backend, database and integrations, with realtime build streaming.</p><p class="tags">FastAPI · React · TypeScript · MongoDB · Celery</p><p><a href="https://github.com/F-K75/forge-ai">Explore Forge ↗</a></p></div></article>
-<article class="project"><div><p class="kicker">Data Engineering · 2025</p><h3>Sell-in / Sell-out Integration</h3></div><div><p>Integrated sell-in and sell-out data from multiple enterprise sources into one commercial analytics layer, harmonising product, customer and transaction records with PySpark transformations and validation logic.</p><p class="tags">Databricks · PySpark · Data Factory · Delta Lake · ADLS Gen2</p></div></article>
-<article class="project"><div><p class="kicker">Data Platform · 2024</p><h3>Digital Data Foundation</h3></div><div><p>Scalable pipelines across Bronze, Silver and Gold medallion layers for master and commercial datasets, governed with Unity Catalog and delivered as validated Gold tables for Power BI.</p><p class="tags">Medallion architecture · Unity Catalog · SQL · Power BI</p></div></article>
-<article class="project"><div><p class="kicker">Content · 56 Videos</p><h3>IncogniTube</h3></div><div><p>Data-led explainers on the money and psychology behind things people already care about: IPL auctions, pricing tricks, subscriptions and entertainment economics.</p><p class="tags">Research · Storytelling · Video · Analytics</p><p><a href="https://www.youtube.com/@incognitub">YouTube ↗</a> · <a href="https://www.instagram.com/incognitub/">Instagram ↗</a></p></div></article>
+<section class="spread about grid-light">
+  <div class="corner"><span>About / CV</span><span>KF®</span></div>
+  <div class="about-grid">
+    <div><div class="photo-wrap"><img src="profile.jpg" alt="Keshav Frendia"></div><p class="caption">that's me — builder of Forge ↑</p></div>
+    <div>
+      <div class="select-box"><h2><span class="thin">Data underneath.</span><br><span class="heavy" style="color:var(--red)">Agents on top.</span></h2></div>
+      <p style="margin-top:34px">I build multi-agent systems and LLM products, backed by 4 years of production Azure data engineering at Mu Sigma, where I'm an Apprentice Leader. Creator of Forge and IncogniTube.</p>
+      <div class="cols">
+        <div><h3>Experience</h3><p><b style="color:var(--red)">2022 — Present</b><br>Apprentice Leader, Data Engineering<br>Mu Sigma, Bengaluru</p></div>
+        <div><h3>Education</h3><p><b style="color:var(--red)">2018 — 2022</b><br>B.Tech, Civil Engineering<br>NIT Kurukshetra</p></div>
+        <div><h3>Tools</h3><ul><li>Python · FastAPI</li><li>React · TypeScript</li><li>Databricks · PySpark</li><li>LangChain · Docker</li></ul></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section id="experience"><h2>Experience</h2>
-<div class="job"><div class="when">2022 — Present</div><div><h3>Apprentice Leader, Data Engineering</h3><p class="where">Mu Sigma Inc. · Bengaluru</p><p>PySpark pipelines on Azure Databricks, orchestrated with Data Factory into Delta Lake medallion architecture. Gold-layer datasets for commercial analytics, product mastering across EAN, ZREP and BOM hierarchies, ML models automating enterprise data mapping, and mentoring junior engineers.</p></div></div>
-<div class="job"><div class="when">2018 — 2022</div><div><h3>B.Tech, Civil Engineering</h3><p class="where">National Institute of Technology, Kurukshetra</p><p>Engineering foundations, then a deliberate move into data and software.</p></div></div>
+<section class="spread divider grid-dark">
+  <div class="corner"><span>Selected work</span><span>01—04</span></div>
+  <h2 style="margin-top:50px"><span class="thin">Selected</span><br><span class="heavy">Work</span></h2>
+  <div class="tabs"><span class="tab">01 Forge</span><span class="tab">02 Sell-in / Sell-out</span><span class="tab">03 Data Foundation</span><span class="tab">04 IncogniTube</span></div>
 </section>
 
-<section id="skills"><h2>Skills</h2><div class="skills">
-<div class="skill"><h3>AI</h3><ul><li>LLM integrations</li><li>Multi-agent workflows</li><li>RAG / retrieval</li><li>LangChain</li><li>Evaluation</li></ul></div>
-<div class="skill"><h3>Software</h3><ul><li>Python</li><li>TypeScript</li><li>FastAPI</li><li>React</li><li>Docker</li><li>REST APIs</li></ul></div>
-<div class="skill"><h3>Data engineering</h3><ul><li>Databricks</li><li>Data Factory</li><li>PySpark</li><li>Delta Lake</li><li>SQL</li><li>Power BI</li></ul></div>
-</div></section>
+<section class="spread case green grid-dark">
+  <div><span class="pill">Project 01 · AI Product</span><h3>Forge</h3><p>An AI-powered full-stack app builder. Describe an app and a coordinated team of agents — Architect, Designer, Developer, Integration, QA — builds frontend, backend, database and integrations with realtime streaming.</p><p><a href="https://github.com/F-K75/forge-ai">Explore Forge ↗</a></p><div class="swatches"><span class="sw" style="background:#e83a1c"></span><span class="sw" style="background:#f3ecdc"></span><span class="sw" style="background:#161616"></span><span class="sw" style="background:#e8912d"></span></div></div>
+  <div class="collage"><div class="card c1"><b>Prompt →</b><div class="big">"Build me a<br>booking app"</div><span class="hand">agents take it from here!</span></div><div class="card c2"><b>Agent pipeline</b><div class="big">Architect → Dev → QA → Deploy</div><span>FastAPI · React · TypeScript · Celery</span></div></div>
+</section>
 
-<section class="contact" id="contact"><h2>Let's build something worth shipping.</h2><p>Open to AI engineering roles and software collaborations. The fastest way to reach me is LinkedIn.</p><div class="links"><a href="https://www.linkedin.com/in/frendiakeshav">LinkedIn ↗</a><a href="resume.pdf">Résumé ↗</a></div></section>
-<footer><span>© 2026 Keshav Frendia</span><span><a href="https://github.com/F-K75">GitHub</a> · <a href="https://www.linkedin.com/in/frendiakeshav">LinkedIn</a> · <a href="https://www.youtube.com/@incognitub">YouTube</a> · <a href="https://www.instagram.com/incognitub/">Instagram</a></span></footer>
-</div>
+<section class="spread case alt navy grid-dark">
+  <div class="collage"><div class="card c1"><b>Enterprise data</b><div class="big">Sell-in +<br>Sell-out</div><span class="hand">one analytics layer</span></div><div class="card c2"><b>Stack</b><div class="big">Databricks<br>PySpark</div><span>Delta Lake · Data Factory · ADLS</span></div></div>
+  <div><span class="pill">Project 02 · 2025</span><h3>Sell-in / Sell-out Integration</h3><p>Integrated sell-in and sell-out data from multiple enterprise sources into one commercial analytics layer, harmonising product, customer and transaction records with validation logic.</p><div class="swatches"><span class="sw" style="background:#f3ecdc"></span><span class="sw" style="background:#e83a1c"></span><span class="sw" style="background:#7fb2e5"></span><span class="sw" style="background:#161616"></span></div></div>
+</section>
+
+<section class="spread case amber grid-light">
+  <div><span class="pill">Project 03 · 2024</span><h3>Digital Data Foundation</h3><p>Scalable pipelines across Bronze, Silver and Gold medallion layers, governed with Unity Catalog and delivered as validated Gold tables for Power BI.</p><div class="swatches"><span class="sw" style="background:#161616"></span><span class="sw" style="background:#f3ecdc"></span><span class="sw" style="background:#173f35"></span><span class="sw" style="background:#e83a1c"></span></div></div>
+  <div class="collage"><div class="card c1"><b>Medallion</b><div class="big">Bronze → Silver<br>→ Gold</div><span class="hand">governed, validated, shipped</span></div><div class="card c2"><b>Governance</b><div class="big">Unity<br>Catalog</div><span>SQL · Power BI</span></div></div>
+</section>
+
+<section class="spread case alt cream-s grid-light">
+  <div class="collage"><div class="card c1" style="background:#161616;color:#f3ecdc"><b>56 videos</b><div class="big">IPL money,<br>pricing tricks</div><span class="hand">hidden systems, explained</span></div><div class="card c2" style="background:#e83a1c;color:#f3ecdc"><b>Watch</b><div class="big">IncogniTube</div><span>YouTube · Instagram</span></div></div>
+  <div><span class="pill">Project 04 · Content</span><h3>IncogniTube</h3><p>Data-led explainers on the money and psychology behind things people already care about: IPL auctions, pricing tricks, subscriptions and entertainment economics.</p><p><a href="https://www.youtube.com/@incognitub">YouTube ↗</a> · <a href="https://www.instagram.com/incognitub/">Instagram ↗</a></p></div>
+</section>
+
+<div class="marquee" style="background:var(--char);color:var(--cream)"><div class="marquee-track"><span>Python ✦</span><span>FastAPI ✦</span><span>React ✦</span><span>Databricks ✦</span><span>PySpark ✦</span><span>LangChain ✦</span><span>Docker ✦</span><span>Python ✦</span><span>FastAPI ✦</span><span>React ✦</span><span>Databricks ✦</span><span>PySpark ✦</span><span>LangChain ✦</span><span>Docker ✦</span></div></div>
+
+<section class="spread closing grid-dark">
+  <div class="corner"><span>Contact</span><span>KF®</span></div>
+  <h2 style="margin-top:60px"><span class="thin">Let's build</span><br><span class="heavy">Something<br>worth shipping</span></h2>
+  <p style="font-size:20px;max-width:34rem">Open to AI engineering roles and software collaborations. Bengaluru-based, open to relocating.</p>
+  <a class="contact-btn" href="https://www.linkedin.com/in/frendiakeshav">Connect on LinkedIn ↗</a>
+  <footer><span>© 2026 Keshav Frendia</span><span><a href="https://github.com/F-K75">GitHub</a> · <a href="resume.pdf">Résumé</a> · <a href="https://www.youtube.com/@incognitub">YouTube</a></span></footer>
+</section>
 </body></html>
