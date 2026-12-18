@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://f-k75.github.io/sitemap.xml
